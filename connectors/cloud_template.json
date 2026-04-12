@@ -1,0 +1,9 @@
+{
+  "connector_type": "cloud",
+  "name": "Cloud Storage Connector",
+  "providers": ["onedrive", "sharepoint"],
+  "tenant_id": "carvedrock-tenant",
+  "sync_interval": 300,
+  "scan_shared_links": true,
+  "scan_external_shares": true
+}
