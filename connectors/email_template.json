@@ -1,0 +1,10 @@
+{
+  "connector_type": "email",
+  "name": "Exchange Online Connector",
+  "server": "exchange.carvedrock.local",
+  "protocol": "SMTP/IMAP",
+  "monitoring_mode": "inline",
+  "scan_attachments": true,
+  "scan_body": true,
+  "log_level": "INFO"
+}

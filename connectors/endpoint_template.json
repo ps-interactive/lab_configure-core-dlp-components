@@ -1,0 +1,13 @@
+{
+  "connector_type": "endpoint",
+  "name": "Endpoint Agent",
+  "agent_version": "3.2.1",
+  "monitored_paths": [
+    "/home/*/Documents",
+    "/home/*/Downloads",
+    "/tmp"
+  ],
+  "file_operations": ["read", "write", "copy", "upload"],
+  "scan_removable": true,
+  "scan_print": true
+}
