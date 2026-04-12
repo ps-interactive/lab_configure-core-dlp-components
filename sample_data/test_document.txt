@@ -1,0 +1,17 @@
+CARVEDROCK CORPORATION - INTERNAL MEMO
+Classification: CONFIDENTIAL
+
+Employee: John Smith (CREK-458721)
+Department: Product Development
+
+RE: Project Neptune Status Update
+
+The CR-X200 prototype testing is complete. Please ensure all SSN
+records (e.g., 123-45-6789) are removed from the shared drive before
+the external audit. Credit card test data (4111-1111-1111-1111) must
+also be purged from the QA environment.
+
+Patient records from the TerrainMax clinical trial (MRN: MED-2024-00142)
+require HIPAA-compliant storage.
+
+Contact: john.smith@carvedrock.com | (555) 123-4567
