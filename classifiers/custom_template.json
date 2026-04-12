@@ -1,0 +1,13 @@
+{
+  "id": "custom-example",
+  "name": "Example Custom Classifier",
+  "description": "Template for custom classifiers",
+  "category": "CUSTOM",
+  "pattern_type": "dictionary",
+  "keywords": [],
+  "case_sensitive": false,
+  "proximity_keywords": [],
+  "proximity_distance": 50,
+  "min_matches": 1,
+  "confidence_threshold": 0.75
+}
