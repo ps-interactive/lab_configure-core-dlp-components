@@ -1,0 +1,19 @@
+{
+  "id": "pii-ssn",
+  "name": "Social Security Number",
+  "description": "Detects US Social Security Numbers in XXX-XX-XXXX format",
+  "category": "PII",
+  "pattern_type": "regex",
+  "patterns": [
+    "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+    "\\b\\d{3}\\s\\d{2}\\s\\d{4}\\b",
+    "\\b\\d{9}\\b"
+  ],
+  "validators": [
+    "not_all_zeros",
+    "not_sequential",
+    "valid_area_number"
+  ],
+  "confidence_threshold": 0.85,
+  "false_positive_reduction": true
+}
