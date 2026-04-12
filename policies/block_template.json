@@ -1,0 +1,16 @@
+{
+  "policy_type": "block",
+  "name": "Block Policy Template",
+  "description": "Block data transfer and notify",
+  "classifiers": [],
+  "connectors": [],
+  "actions": {
+    "log": true,
+    "alert": true,
+    "block": true,
+    "quarantine": true
+  },
+  "alert_recipients": ["security@carvedrock.com", "compliance@carvedrock.com"],
+  "severity_threshold": "high",
+  "enabled": false
+}
