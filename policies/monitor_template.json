@@ -1,0 +1,15 @@
+{
+  "policy_type": "monitor",
+  "name": "Monitoring Policy Template",
+  "description": "Log detections without blocking",
+  "classifiers": [],
+  "connectors": [],
+  "actions": {
+    "log": true,
+    "alert": false,
+    "block": false,
+    "quarantine": false
+  },
+  "severity_threshold": "low",
+  "enabled": false
+}

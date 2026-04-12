@@ -1,0 +1,16 @@
+{
+  "policy_type": "notify",
+  "name": "Notification Policy Template",
+  "description": "Log detections and send email alerts",
+  "classifiers": [],
+  "connectors": [],
+  "actions": {
+    "log": true,
+    "alert": true,
+    "block": false,
+    "quarantine": false
+  },
+  "alert_recipients": ["security@carvedrock.com"],
+  "severity_threshold": "medium",
+  "enabled": false
+}
